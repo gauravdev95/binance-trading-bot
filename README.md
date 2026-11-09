@@ -34,7 +34,7 @@ export API_SECRET="your_testnet_api_secret"
 
 ## Usage
 
-Run commands from the `trading_bot` directory.
+Run commands from the repo root (the bot code lives in `bot/`).
 
 Market buy:
 
